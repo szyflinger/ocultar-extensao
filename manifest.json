@@ -1,0 +1,9 @@
+{
+  "id": "ocultar-extensao",
+  "name": "Ocultar extensão",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "description": "Oculta a extensão dos arquivos (.pdf, .jpg etc.) nos links do Live Preview, sem alterar a nota.",
+  "author": "Alan",
+  "isDesktopOnly": false
+}

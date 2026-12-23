@@ -1,0 +1,5 @@
+/* Callouts, tabelas e notas incorporadas são renderizados dentro do Live Preview */
+.markdown-source-view.is-live-preview .ocultar-extensao,
+body.ocultar-extensao-leitura .ocultar-extensao {
+  display: none;
+}
